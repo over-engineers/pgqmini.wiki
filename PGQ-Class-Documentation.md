@@ -1,5 +1,3 @@
-# `PGQ` Class Documentation
-
 The `PGQ` class is a Python interface for managing a PostgreSQL-based message queue.
 
 ---
